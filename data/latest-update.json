@@ -1,10 +1,12 @@
 {
-  "checked_at": "2026-12-14T11:18:51+08:00",
+  "checked_at": "2026-12-14T11:25:04+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4021
   },
-  "errors": {},
+  "errors": {
+    "annual": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "changes": {
     "cea": {
       "added": [],
@@ -20,15 +22,15 @@
   "sources": {
     "cea": {
       "updated_at": "2026-12-14T11:18:51+08:00",
-      "status": "ok",
-      "warning": "",
+      "status": "partial",
+      "warning": "年度目录获取失败，保留已有记录",
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-14T11:18:51+08:00"
+      "bulletin_checked_at": "2026-12-14T11:25:04+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-14T11:18:51+08:00",
+      "updated_at": "2026-12-14T11:25:04+08:00",
       "status": "ok",
       "warning": "",
       "count": 4021,
