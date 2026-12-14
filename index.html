@@ -671,9 +671,39 @@ body{font-size:16px}label{font-size:14px}select,button{min-height:44px}select{ap
 </style>
 <style>
 .year-filter{display:flex;flex-direction:column;gap:5px;position:relative;z-index:1200;width:176px}.year-filter>span{font-size:14px}.year-filter details{position:relative}.year-filter summary{font-size:16px;min-height:44px;line-height:28px;padding:7px 10px;border:1px solid #bbc7c7;border-radius:4px;background:#fff;cursor:pointer;white-space:nowrap}.year-options{position:absolute;left:0;top:calc(100% + 6px);width:min(300px,calc(100vw - 28px));max-height:65svh;overflow:auto;padding:10px 12px;background:#fff;border:1px solid #bbc7c7;border-radius:5px;box-shadow:0 3px 12px #263b3d22;z-index:1201}.year-actions{display:flex;gap:8px;margin-bottom:7px}.year-actions button{flex:1}.year-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 5px}.year-grid label{display:flex;flex-direction:row;align-items:center;gap:6px;min-height:44px;font-size:15px;cursor:pointer;white-space:nowrap}.year-grid input{width:17px;height:17px;margin:0;accent-color:#385f72}.year-options #year-done{display:block;width:100%;margin-top:7px}@media(max-width:360px){.year-filter{width:166px}.year-options{padding:10px}.year-grid{gap:0 4px}}
+[hidden]{display:none!important}
+.time-mode{display:flex;border:1px solid #bbc7c7;border-radius:5px;overflow:hidden}
+.time-mode button{border:0;border-radius:0;min-height:42px;padding:7px 12px}
+.time-mode button[aria-pressed=true]{color:white;background:#385f72}
+.time-mode button:focus-visible{outline:2px solid #d29633;outline-offset:-3px}
+#date-range{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:min(328px,100%)}
+#date-range label{min-width:0}
+#date-range input{font:16px 'Times New Roman','SimSun','Songti SC',serif;width:100%;min-width:0;height:44px;background:white;border:1px solid #bbc7c7;border-radius:4px;padding:5px 7px;color:#293b40}
+#date-range input[aria-invalid=true]{border-color:#b34526}
+#export:disabled{opacity:.55;cursor:default}
+.detail.invalid{color:#a33a1c}
+@media(max-width:600px){
+  .controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .controls>label:first-child,.time-mode,#date-range{grid-column:1/-1;width:100%}
+  .time-mode button{flex:1}
+  .year-filter{width:auto;min-width:0}
+  .year-filter summary{overflow:hidden;text-overflow:ellipsis}
+  .controls>label{min-width:0}
+  .controls select{width:100%;min-width:0}
+  #count{margin:0;align-self:center;text-align:center}
+  #date-range input{padding:5px 3px}
+}
 </style></head><body>
 <header><h1>2016年以来中国及周边地震分布</h1><p>2016-01-01起 · M≥5.0 · 圆点大小与颜色均表示震级</p><p id="update-status" aria-live="polite"></p>
-<div class="controls"><label>数据口径<select id="source"><option value="usgs">中国及周边区域 · USGS</option><option value="cea">中国地震局 · 含最新速报</option></select></label><div class="year-filter"><span id="year-title">年份（可多选）</span><details id="year-menu"><summary id="year-summary">全部年份</summary><div class="year-options"><div class="year-actions"><button type="button" id="year-all">全选</button><button type="button" id="year-clear">清空</button></div><div id="year" class="year-grid" role="group" aria-labelledby="year-title"></div><button type="button" id="year-done">完成</button></div></details></div><label>震级<select id="mag"><option value="5">M≥5.0</option><option value="5.5">M≥5.5</option><option value="6">M≥6.0</option><option value="6.5">M≥6.5</option><option value="7">M≥7.0</option><option value="7.5">M≥7.5</option></select></label><button id="reset">恢复全图</button><button id="export">导出筛选清单</button><span class="count" id="count" aria-live="polite"></span></div><p class="detail" id="detail" aria-live="polite">点击圆点查看时间、震级、深度、坐标和原始来源；重叠点可放大查看。</p></header>
+<div class="controls"><label>数据口径<select id="source"><option value="usgs">中国及周边区域 · USGS</option><option value="cea">中国地震局 · 含最新速报</option></select></label><div class="time-mode" role="group" aria-label="时间筛选">
+<button type="button" id="by-year" aria-pressed="true" aria-controls="year-filter">按年份</button>
+<button type="button" id="by-date" aria-pressed="false" aria-controls="date-range">日期范围</button>
+</div>
+<div id="date-range" hidden>
+<label>开始日期<input id="date-start" type="date" min="2016-01-01" required></label>
+<label>结束日期<input id="date-end" type="date" min="2016-01-01" required></label>
+</div>
+<div class="year-filter" id="year-filter"><span id="year-title">年份（可多选）</span><details id="year-menu"><summary id="year-summary">全部年份</summary><div class="year-options"><div class="year-actions"><button type="button" id="year-all">全选</button><button type="button" id="year-clear">清空</button></div><div id="year" class="year-grid" role="group" aria-labelledby="year-title"></div><button type="button" id="year-done">完成</button></div></details></div><label>震级<select id="mag"><option value="5">M≥5.0</option><option value="5.5">M≥5.5</option><option value="6">M≥6.0</option><option value="6.5">M≥6.5</option><option value="7">M≥7.0</option><option value="7.5">M≥7.5</option></select></label><button id="reset">恢复全图</button><button id="export">导出筛选清单</button><span class="count" id="count" aria-live="polite"></span></div><p class="detail" id="detail" aria-live="polite">点击圆点查看时间、震级、深度、坐标和原始来源；重叠点可放大查看。</p></header>
 <main><div id="map" aria-label="中国及周边地震交互地图"></div></main><footer><div id="scope"></div><div>底图：阿里云DataV省级地理边界、Natural Earth陆地轮廓；每天北京时间08:15自动检查并更新（平台排队可能稍延迟），非实时监测；地图数据随网页加载。原始震级值和类型分别保留，两份目录独立显示。</div><div>数据来源：<a href="https://www.cea.gov.cn/cea/dzpd/zqsd-lsdz/dztj/index.html" target="_blank" rel="noopener">中国地震局大震统计</a> · <a href="https://earthquake.usgs.gov/fdsnws/event/1/" target="_blank" rel="noopener">USGS地震目录接口</a> · <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · <a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">DataV地理边界</a></div></footer>
 <script>/* @preserve
  * Leaflet 1.9.4, a JS library for interactive maps. https://leafletjs.com
@@ -709,8 +739,68 @@ document.addEventListener('click',e=>{if(!yearMenu.contains(e.target))yearMenu.o
 yearMenu.addEventListener('keydown',e=>{if(e.key==='Escape'){yearMenu.open=false;document.getElementById('year-summary').focus();}});
 const legend=L.control({position:'bottomleft'});legend.onAdd=()=>{const d=L.DomUtil.create('div','legend');d.innerHTML='<strong>震级 / Magnitude</strong>'+bins.map(([t,c,r])=>`<div><span style="width:36px;min-width:36px;text-align:center"><i style="width:${2*r}px;height:${2*r}px;background:${c}"></i></span><span>${t}</span><small data-bin="${t}"></small></div>`).join('');L.DomEvent.disableClickPropagation(d);return d};legend.addTo(map);
 function updateStatus(){const info=UPDATE_META.sources[source.value];const stamp=t=>t?t.slice(0,19).replace('T',' '):'暂无成功更新';const label=source.value==='usgs'?'USGS区域目录':'国内目录';const el=document.getElementById('update-status');el.textContent=`${label} · 最近完整更新：${stamp(info.updated_at)}（北京时间） · 每天08:15自动检查`;if(info.warning)el.textContent+=` · ${info.warning}（本次检查：${stamp(UPDATE_META.checked_at)}）`;el.style.color=info.status==='ok'?'':'#9a4b00';if(source.value==='cea')el.title=`年度目录最近检查：${stamp(info.annual_checked_at)}；官方速报最近检查：${stamp(info.bulletin_checked_at)}`;else el.title='数据源可能修订事件参数，地图保留对应来源的首选值。';}
-function render(){updateStatus();const years=getSelectedYears();const selectedYearSet=new Set(years);updateYearSummary(years);document.getElementById('detail').textContent=years.length?'点击圆点查看时间、震级、深度、坐标和原始来源；重叠点可放大查看。':'请至少选择一个年份。';points.clearLayers();visible=DATA[source.value].filter(e=>selectedYearSet.has(e.year)&&e.magnitude>=Number(mag.value));for(const e of [...visible].sort((a,b)=>a.magnitude-b.magnitude)){const [_,color,r]=bins[category(e.magnitude)];const marker=L.circleMarker([e.latitude,e.longitude],{radius:r,color:'#fff',weight:e.magnitude<6?.4:1,fillColor:color,fillOpacity:e.magnitude<6?.52:.82});marker.bindTooltip(`${escape(e.place)} · M${e.magnitude.toFixed(1)} · ${e.date.slice(0,10)}`);marker.bindPopup(`<strong>${escape(e.place)}</strong><br>${e.date}（北京时间）<br>震级 M${e.magnitude.toFixed(1)} · ${escape(e.mag_type)}<br>深度 ${e.depth_km} km<br>${e.latitude.toFixed(3)}°N, ${e.longitude.toFixed(3)}°E<br><a href="${escape(e.url)}" target="_blank" rel="noopener">查看原始来源</a>${e.additional_source_url?` · <a href="${escape(e.additional_source_url)}" target="_blank" rel="noopener">官方通报</a>`:''}`);marker.on('click',()=>{document.getElementById('detail').textContent=`${e.date} · ${e.place} · M${e.magnitude.toFixed(1)} · ${e.mag_type} · 深度${e.depth_km} km`});marker.addTo(points)}pointCount=points.getLayers().length;document.getElementById('count').textContent=`${visible.length} 次地震`;document.getElementById('scope').textContent=source.value==='usgs'?'USGS口径：70°E—145°E、0°—55°N内的全部查询记录；含达到门槛的余震。首选震级包括mww、mwr、mwb、mwc、mb，不作统一震级换算。':'中国地震局口径：2016年起的年度栏目及中国地震台网官方速报，M≥5.0；以国内及邻近海域为主，不能等同周边各国完整目录。原站未说明具体震级标度。';bins.forEach(([t],i)=>{const label=document.querySelector(`[data-bin="${t}"]`);const count=visible.filter(e=>category(e.magnitude)===i).length;label.textContent=count+'次';label.parentElement.style.display=count?'':'none';});legend.getContainer().style.display=visible.length?'':'none';window.__mapState={source:source.value,count:visible.length,pointCount,years};}
-[source,mag].forEach(e=>e.addEventListener('change',render));document.getElementById('reset').addEventListener('click',()=>map.fitBounds(bounds,{padding:[15,15]}));document.getElementById('export').addEventListener('click',()=>{const fields=['id','date','magnitude','mag_type','latitude','longitude','depth_km','place','url'];const quote=s=>'"'+String(s??'').replaceAll('"','""')+'"';const csv='\ufeff'+[fields.join(','),...visible.map(e=>fields.map(k=>quote(e[k])).join(','))].join('\r\n');const a=document.createElement('a');const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.href=u;const selected=getSelectedYears();const yearTag=selected.length===year.querySelectorAll('input').length?'all':selected.length?selected.join('-'):'none';a.download=`earthquakes_${source.value}_${yearTag}_M${mag.value}.csv`;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)});
+const dateStart=document.getElementById('date-start'),dateEnd=document.getElementById('date-end');
+const byYear=document.getElementById('by-year'),byDate=document.getElementById('by-date');
+const dateLimit=UPDATE_META.checked_at.slice(0,10);
+dateStart.max=dateEnd.max=dateLimit;
+dateStart.value=dateStart.min;
+dateEnd.value=dateLimit;
+let dateMode=false;
+function setTimeMode(useDates){
+  dateMode=useDates;
+  yearMenu.open=false;
+  document.getElementById('year-filter').hidden=useDates;
+  document.getElementById('date-range').hidden=!useDates;
+  byYear.setAttribute('aria-pressed',String(!useDates));
+  byDate.setAttribute('aria-pressed',String(useDates));
+}
+function rangeError(){
+  if(!dateStart.value||!dateEnd.value)return '请填写完整的开始日期和结束日期。';
+  if(!dateStart.validity.valid||!dateEnd.validity.valid)return '可选日期为 2016-01-01 至 '+dateLimit+'。';
+  return dateStart.value>dateEnd.value?'开始日期不能晚于结束日期。':'';
+}
+function syncRangeLink(){
+  if(!/^https?:$/.test(location.protocol))return;
+  const url=new URL(location.href);
+  if(dateMode){
+    url.searchParams.set('start',dateStart.value);
+    url.searchParams.set('end',dateEnd.value);
+  }else{
+    url.searchParams.delete('start');
+    url.searchParams.delete('end');
+  }
+  if(url.href!==location.href)history.replaceState(null,'',url);
+}
+byYear.addEventListener('click',()=>{setTimeMode(false);render()});
+byDate.addEventListener('click',()=>{setTimeMode(true);render()});
+for(const field of [dateStart,dateEnd])field.addEventListener('input',render);
+const params=new URLSearchParams(location.search);
+if(params.has('start')||params.has('end')){
+  dateStart.value=params.get('start')??dateStart.min;
+  dateEnd.value=params.get('end')??dateLimit;
+  setTimeMode(true);
+}
+function render(){
+  updateStatus();
+  const years=getSelectedYears(),selectedYearSet=new Set(years);
+  updateYearSummary(years);
+  const error=dateMode?rangeError():'';
+  const detail=document.getElementById('detail');
+  detail.classList.toggle('invalid',Boolean(error));
+  for(const field of [dateStart,dateEnd])field.setAttribute('aria-invalid',String(Boolean(error)));
+  document.getElementById('export').disabled=Boolean(error);
+  if(!error)syncRangeLink();
+  const inPeriod=e=>{
+    if(!dateMode)return selectedYearSet.has(e.year);
+    const day=e.date.slice(0,10); // Both catalogs already use Beijing local dates.
+    return day>=dateStart.value&&day<=dateEnd.value;
+  };
+  detail.textContent=error||(dateMode?'按北京时间筛选，含起止两日。点击圆点查看详情。':years.length?'点击圆点查看时间、震级、深度、坐标和原始来源；重叠点可放大查看。':'请至少选择一个年份。');
+  points.clearLayers();
+  visible=error?[]:DATA[source.value].filter(e=>inPeriod(e)&&e.magnitude>=Number(mag.value));
+  if(!error&&!visible.length&&(dateMode||years.length))detail.textContent='所选时间和震级范围内没有地震记录。';
+  for(const e of [...visible].sort((a,b)=>a.magnitude-b.magnitude)){const [_,color,r]=bins[category(e.magnitude)];const marker=L.circleMarker([e.latitude,e.longitude],{radius:r,color:'#fff',weight:e.magnitude<6?.4:1,fillColor:color,fillOpacity:e.magnitude<6?.52:.82});marker.bindTooltip(`${escape(e.place)} · M${e.magnitude.toFixed(1)} · ${e.date.slice(0,10)}`);marker.bindPopup(`<strong>${escape(e.place)}</strong><br>${e.date}（北京时间）<br>震级 M${e.magnitude.toFixed(1)} · ${escape(e.mag_type)}<br>深度 ${e.depth_km} km<br>${e.latitude.toFixed(3)}°N, ${e.longitude.toFixed(3)}°E<br><a href="${escape(e.url)}" target="_blank" rel="noopener">查看原始来源</a>${e.additional_source_url?` · <a href="${escape(e.additional_source_url)}" target="_blank" rel="noopener">官方通报</a>`:''}`);marker.on('click',()=>{document.getElementById('detail').textContent=`${e.date} · ${e.place} · M${e.magnitude.toFixed(1)} · ${e.mag_type} · 深度${e.depth_km} km`});marker.addTo(points)}pointCount=points.getLayers().length;document.getElementById('count').textContent=`${visible.length} 次地震`;document.getElementById('scope').textContent=source.value==='usgs'?'USGS口径：70°E—145°E、0°—55°N内的全部查询记录；含达到门槛的余震。首选震级包括mww、mwr、mwb、mwc、mb，不作统一震级换算。':'中国地震局口径：2016年起的年度栏目及中国地震台网官方速报，M≥5.0；以国内及邻近海域为主，不能等同周边各国完整目录。原站未说明具体震级标度。';bins.forEach(([t],i)=>{const label=document.querySelector(`[data-bin="${t}"]`);const count=visible.filter(e=>category(e.magnitude)===i).length;label.textContent=count+'次';label.parentElement.style.display=count?'':'none';});legend.getContainer().style.display=visible.length?'':'none';window.__mapState={source:source.value,count:visible.length,pointCount,years};}
+[source,mag].forEach(e=>e.addEventListener('change',render));document.getElementById('reset').addEventListener('click',()=>map.fitBounds(bounds,{padding:[15,15]}));document.getElementById('export').addEventListener('click',()=>{const fields=['id','date','magnitude','mag_type','latitude','longitude','depth_km','place','url'];const quote=s=>'"'+String(s??'').replaceAll('"','""')+'"';const csv='\ufeff'+[fields.join(','),...visible.map(e=>fields.map(k=>quote(e[k])).join(','))].join('\r\n');const a=document.createElement('a');const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.href=u;const selected=getSelectedYears();const yearTag=dateMode?dateStart.value+'_'+dateEnd.value:selected.length===year.querySelectorAll('input').length?'all':selected.length?selected.join('-'):'none';a.download=`earthquakes_${source.value}_${yearTag}_M${mag.value}.csv`;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)});
 map.fitBounds(bounds,{padding:[15,15]});map.on('resize',()=>map.fitBounds(bounds,{padding:[15,15]}));render();
 </script></body></html>
 
