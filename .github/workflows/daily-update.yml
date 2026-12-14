@@ -66,4 +66,3 @@ jobs:
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: python scripts/verify_published.py
-
