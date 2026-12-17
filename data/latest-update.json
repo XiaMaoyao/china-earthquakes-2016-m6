@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T19:44:55+08:00",
+  "checked_at": "2026-12-17T13:54:01+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4020
@@ -14,71 +14,77 @@
       "revised": []
     },
     "usgs": {
-      "added": [
-        {
-          "id": "us7000u6fx",
-          "source": "USGS ComCat",
-          "time": "2026-12-16T09:00:48.563000+08:00",
-          "date": "2026-12-16 09:00:48",
-          "year": 2026,
-          "magnitude": 5.7,
-          "mag_type": "mww",
-          "latitude": 27.4159,
-          "longitude": 138.92,
-          "depth_km": 567.115,
-          "place": "Bonin Islands, Japan region",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        }
-      ],
-      "removed": [
-        {
-          "id": "us7000tyw6",
-          "source": "USGS ComCat",
-          "time": "2026-11-18T08:46:31.253000+08:00",
-          "date": "2026-11-18 08:46:31",
-          "year": 2026,
-          "magnitude": 5.2,
-          "mag_type": "mb",
-          "latitude": 39.1458,
-          "longitude": 71.6652,
-          "depth_km": 10,
-          "place": "15 km SE of Karakenja, Tajikistan",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyw6",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        }
-      ],
+      "added": [],
+      "removed": [],
       "revised": [
         {
-          "id": "us6000ucly",
+          "id": "us6000ubxb",
           "fields": {
             "time": {
-              "old": "2026-11-21T18:45:33.230000+08:00",
-              "new": "2026-11-21T18:45:33.233000+08:00"
+              "old": "2026-11-19T09:34:48.394000+08:00",
+              "new": "2026-11-19T09:34:48.108000+08:00"
+            },
+            "latitude": {
+              "old": 0.5027,
+              "new": 0.4839
+            },
+            "longitude": {
+              "old": 96.6318,
+              "new": 96.6045
+            },
+            "place": {
+              "old": "130 km W of Teluk Dalam, Indonesia",
+              "new": "133 km W of Teluk Dalam, Indonesia"
+            }
+          }
+        },
+        {
+          "id": "us6000uf3p",
+          "fields": {
+            "time": {
+              "old": "2026-12-02T23:59:37.071000+08:00",
+              "new": "2026-12-02T23:59:37.568000+08:00"
             },
             "magnitude": {
-              "old": 5.9,
-              "new": 5.7
+              "old": 5.2,
+              "new": 5.3
             },
             "mag_type": {
               "old": "mb",
               "new": "mww"
             },
             "latitude": {
-              "old": 37.1958,
-              "new": 37.2013
+              "old": 2.9102,
+              "new": 2.9758
             },
             "longitude": {
-              "old": 96.6398,
-              "new": 96.6192
+              "old": 127.0155,
+              "new": 126.7499
             },
             "place": {
-              "old": "238 km SW of Yanglong, China",
-              "new": "239 km SW of Yanglong, China"
+              "old": "171 km NW of Tobelo, Indonesia",
+              "new": "196 km NW of Tobelo, Indonesia"
+            }
+          }
+        },
+        {
+          "id": "us7000tz1a",
+          "fields": {
+            "time": {
+              "old": "2026-11-19T00:06:51.066000+08:00",
+              "new": "2026-11-19T00:06:50.985000+08:00"
+            },
+            "latitude": {
+              "old": 12.121,
+              "new": 12.1173
+            },
+            "longitude": {
+              "old": 143.9584,
+              "new": 144.0236
+            },
+            "place": {
+              "old": "148 km SSW of Merizo Village, Guam",
+              "new": "145 km SSW of Merizo Village, Guam"
             }
           }
         }
@@ -93,10 +99,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-16T19:44:55+08:00"
+      "bulletin_checked_at": "2026-12-17T13:54:01+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-16T19:44:55+08:00",
+      "updated_at": "2026-12-17T13:54:01+08:00",
       "status": "ok",
       "warning": "",
       "count": 4020,
