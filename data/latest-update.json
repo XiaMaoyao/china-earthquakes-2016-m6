@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T13:54:01+08:00",
+  "checked_at": "2026-12-18T13:24:33+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4020
@@ -18,73 +18,40 @@
       "removed": [],
       "revised": [
         {
-          "id": "us6000ubxb",
+          "id": "us6000udef",
           "fields": {
             "time": {
-              "old": "2026-11-19T09:34:48.394000+08:00",
-              "new": "2026-11-19T09:34:48.108000+08:00"
+              "old": "2026-11-25T16:47:16.394000+08:00",
+              "new": "2026-11-25T16:47:16.359000+08:00"
             },
             "latitude": {
-              "old": 0.5027,
-              "new": 0.4839
+              "old": 21.8162,
+              "new": 21.8308
             },
             "longitude": {
-              "old": 96.6318,
-              "new": 96.6045
+              "old": 121.5241,
+              "new": 121.4702
             },
             "place": {
-              "old": "130 km W of Teluk Dalam, Indonesia",
-              "new": "133 km W of Teluk Dalam, Indonesia"
+              "old": "83 km ESE of Hengchun, Taiwan",
+              "new": "77 km ESE of Hengchun, Taiwan"
             }
           }
         },
         {
-          "id": "us6000uf3p",
+          "id": "us7000u61t",
           "fields": {
-            "time": {
-              "old": "2026-12-02T23:59:37.071000+08:00",
-              "new": "2026-12-02T23:59:37.568000+08:00"
-            },
-            "magnitude": {
-              "old": 5.2,
-              "new": 5.3
-            },
-            "mag_type": {
-              "old": "mb",
-              "new": "mww"
-            },
             "latitude": {
-              "old": 2.9102,
-              "new": 2.9758
+              "old": 35.8443,
+              "new": 35.844
             },
             "longitude": {
-              "old": 127.0155,
-              "new": 126.7499
+              "old": 105.3684,
+              "new": 105.37
             },
             "place": {
-              "old": "171 km NW of Tobelo, Indonesia",
-              "new": "196 km NW of Tobelo, Indonesia"
-            }
-          }
-        },
-        {
-          "id": "us7000tz1a",
-          "fields": {
-            "time": {
-              "old": "2026-11-19T00:06:51.066000+08:00",
-              "new": "2026-11-19T00:06:50.985000+08:00"
-            },
-            "latitude": {
-              "old": 12.121,
-              "new": 12.1173
-            },
-            "longitude": {
-              "old": 143.9584,
-              "new": 144.0236
-            },
-            "place": {
-              "old": "148 km SSW of Merizo Village, Guam",
-              "new": "145 km SSW of Merizo Village, Guam"
+              "old": "73 km ENE of Dingxi, China",
+              "new": "74 km ENE of Dingxi, China"
             }
           }
         }
@@ -99,10 +66,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-17T13:54:01+08:00"
+      "bulletin_checked_at": "2026-12-18T13:24:33+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-17T13:54:01+08:00",
+      "updated_at": "2026-12-18T13:24:33+08:00",
       "status": "ok",
       "warning": "",
       "count": 4020,
