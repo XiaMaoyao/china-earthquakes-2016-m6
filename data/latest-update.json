@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T13:24:33+08:00",
+  "checked_at": "2026-12-19T13:14:27+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4020
@@ -14,44 +14,125 @@
       "revised": []
     },
     "usgs": {
-      "added": [],
-      "removed": [],
+      "added": [
+        {
+          "id": "us6000ue9f",
+          "source": "USGS ComCat",
+          "time": "2026-11-29T12:54:24.827000+08:00",
+          "date": "2026-11-29 12:54:24",
+          "year": 2026,
+          "magnitude": 5,
+          "mag_type": "mb",
+          "latitude": 2.781,
+          "longitude": 126.7689,
+          "depth_km": 35,
+          "place": "180 km NW of Tobelo, Indonesia",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f",
+          "source_file": "usgs.geojson",
+          "source_page": "",
+          "source_row": ""
+        }
+      ],
+      "removed": [
+        {
+          "id": "us7000ty14",
+          "source": "USGS ComCat",
+          "time": "2026-11-14T00:17:51.762000+08:00",
+          "date": "2026-11-14 00:17:51",
+          "year": 2026,
+          "magnitude": 5.3,
+          "mag_type": "mb",
+          "latitude": 42.1941,
+          "longitude": 83.6903,
+          "depth_km": 10,
+          "place": "82 km NE of Kuqa, China",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty14",
+          "source_file": "usgs.geojson",
+          "source_page": "",
+          "source_row": ""
+        }
+      ],
       "revised": [
         {
-          "id": "us6000udef",
+          "id": "us6000ud0r",
           "fields": {
             "time": {
-              "old": "2026-11-25T16:47:16.394000+08:00",
-              "new": "2026-11-25T16:47:16.359000+08:00"
+              "old": "2026-11-15T21:42:15.042000+08:00",
+              "new": "2026-11-15T21:42:11.307000+08:00"
+            },
+            "magnitude": {
+              "old": 5.5,
+              "new": 5.4
+            },
+            "mag_type": {
+              "old": "mb",
+              "new": "mww"
             },
             "latitude": {
-              "old": 21.8162,
-              "new": 21.8308
+              "old": 9.6799,
+              "new": 9.6829
             },
             "longitude": {
-              "old": 121.5241,
-              "new": 121.4702
+              "old": 126.11,
+              "new": 126.1063
             },
-            "place": {
-              "old": "83 km ESE of Hengchun, Taiwan",
-              "new": "77 km ESE of Hengchun, Taiwan"
+            "depth_km": {
+              "old": 35,
+              "new": 10
             }
           }
         },
         {
-          "id": "us7000u61t",
+          "id": "us6000ue97",
           "fields": {
+            "time": {
+              "old": "2026-11-29T12:17:11.625000+08:00",
+              "new": "2026-11-29T12:17:11.948000+08:00"
+            },
             "latitude": {
-              "old": 35.8443,
-              "new": 35.844
+              "old": 26.3381,
+              "new": 26.3555
             },
             "longitude": {
-              "old": 105.3684,
-              "new": 105.37
+              "old": 127.3433,
+              "new": 127.332
+            },
+            "depth_km": {
+              "old": 38.294,
+              "new": 40.735
             },
             "place": {
-              "old": "73 km ENE of Dingxi, China",
-              "new": "74 km ENE of Dingxi, China"
+              "old": "36 km WNW of Naha, Japan",
+              "new": "38 km WNW of Naha, Japan"
+            }
+          }
+        },
+        {
+          "id": "us7000tyek",
+          "fields": {
+            "time": {
+              "old": "2026-11-15T21:41:39.470000+08:00",
+              "new": "2026-11-15T21:41:35.646000+08:00"
+            },
+            "mag_type": {
+              "old": "mb",
+              "new": "mww"
+            },
+            "latitude": {
+              "old": 9.8669,
+              "new": 9.789
+            },
+            "longitude": {
+              "old": 126.2599,
+              "new": 126.2363
+            },
+            "depth_km": {
+              "old": 35,
+              "new": 10
+            },
+            "place": {
+              "old": "17 km E of Pilar, Philippines",
+              "new": "14 km ENE of Union, Philippines"
             }
           }
         }
@@ -66,10 +147,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-18T13:24:33+08:00"
+      "bulletin_checked_at": "2026-12-19T13:14:27+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-18T13:24:33+08:00",
+      "updated_at": "2026-12-19T13:14:27+08:00",
       "status": "ok",
       "warning": "",
       "count": 4020,
