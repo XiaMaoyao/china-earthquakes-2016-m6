@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T13:14:27+08:00",
+  "checked_at": "2026-12-20T13:01:54+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4020
@@ -14,125 +14,31 @@
       "revised": []
     },
     "usgs": {
-      "added": [
-        {
-          "id": "us6000ue9f",
-          "source": "USGS ComCat",
-          "time": "2026-11-29T12:54:24.827000+08:00",
-          "date": "2026-11-29 12:54:24",
-          "year": 2026,
-          "magnitude": 5,
-          "mag_type": "mb",
-          "latitude": 2.781,
-          "longitude": 126.7689,
-          "depth_km": 35,
-          "place": "180 km NW of Tobelo, Indonesia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        }
-      ],
-      "removed": [
-        {
-          "id": "us7000ty14",
-          "source": "USGS ComCat",
-          "time": "2026-11-14T00:17:51.762000+08:00",
-          "date": "2026-11-14 00:17:51",
-          "year": 2026,
-          "magnitude": 5.3,
-          "mag_type": "mb",
-          "latitude": 42.1941,
-          "longitude": 83.6903,
-          "depth_km": 10,
-          "place": "82 km NE of Kuqa, China",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty14",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        }
-      ],
+      "added": [],
+      "removed": [],
       "revised": [
         {
-          "id": "us6000ud0r",
+          "id": "us7000ty9l",
           "fields": {
             "time": {
-              "old": "2026-11-15T21:42:15.042000+08:00",
-              "new": "2026-11-15T21:42:11.307000+08:00"
-            },
-            "magnitude": {
-              "old": 5.5,
-              "new": 5.4
-            },
-            "mag_type": {
-              "old": "mb",
-              "new": "mww"
+              "old": "2026-11-15T00:04:22.200000+08:00",
+              "new": "2026-11-15T00:04:22.273000+08:00"
             },
             "latitude": {
-              "old": 9.6799,
-              "new": 9.6829
+              "old": 8.3992,
+              "new": 8.3995
             },
             "longitude": {
-              "old": 126.11,
-              "new": 126.1063
+              "old": 126.2106,
+              "new": 126.19
             },
             "depth_km": {
-              "old": 35,
-              "new": 10
-            }
-          }
-        },
-        {
-          "id": "us6000ue97",
-          "fields": {
-            "time": {
-              "old": "2026-11-29T12:17:11.625000+08:00",
-              "new": "2026-11-29T12:17:11.948000+08:00"
-            },
-            "latitude": {
-              "old": 26.3381,
-              "new": 26.3555
-            },
-            "longitude": {
-              "old": 127.3433,
-              "new": 127.332
-            },
-            "depth_km": {
-              "old": 38.294,
-              "new": 40.735
+              "old": 154.066,
+              "new": 155.12
             },
             "place": {
-              "old": "36 km WNW of Naha, Japan",
-              "new": "38 km WNW of Naha, Japan"
-            }
-          }
-        },
-        {
-          "id": "us7000tyek",
-          "fields": {
-            "time": {
-              "old": "2026-11-15T21:41:39.470000+08:00",
-              "new": "2026-11-15T21:41:35.646000+08:00"
-            },
-            "mag_type": {
-              "old": "mb",
-              "new": "mww"
-            },
-            "latitude": {
-              "old": 9.8669,
-              "new": 9.789
-            },
-            "longitude": {
-              "old": 126.2599,
-              "new": 126.2363
-            },
-            "depth_km": {
-              "old": 35,
-              "new": 10
-            },
-            "place": {
-              "old": "17 km E of Pilar, Philippines",
-              "new": "14 km ENE of Union, Philippines"
+              "old": "7 km SE of Tagbina, Philippines",
+              "new": "6 km SSE of Tagbina, Philippines"
             }
           }
         }
@@ -147,10 +53,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-19T13:14:27+08:00"
+      "bulletin_checked_at": "2026-12-20T13:01:54+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-19T13:14:27+08:00",
+      "updated_at": "2026-12-20T13:01:54+08:00",
       "status": "ok",
       "warning": "",
       "count": 4020,
