@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T13:01:54+08:00",
+  "checked_at": "2026-12-21T13:41:58+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4020
@@ -14,31 +14,92 @@
       "revised": []
     },
     "usgs": {
-      "added": [],
-      "removed": [],
+      "added": [
+        {
+          "id": "us7000u5u2",
+          "source": "USGS ComCat",
+          "time": "2026-12-12T17:27:47.263000+08:00",
+          "date": "2026-12-12 17:27:47",
+          "year": 2026,
+          "magnitude": 5,
+          "mag_type": "mww",
+          "latitude": 5.4958,
+          "longitude": 125.4495,
+          "depth_km": 204.392,
+          "place": "9 km SSE of Bukid, Philippines",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
+          "source_file": "usgs.geojson",
+          "source_page": "",
+          "source_row": ""
+        }
+      ],
+      "removed": [
+        {
+          "id": "us7000tyyw",
+          "source": "USGS ComCat",
+          "time": "2026-11-18T17:37:00.673000+08:00",
+          "date": "2026-11-18 17:37:00",
+          "year": 2026,
+          "magnitude": 5.3,
+          "mag_type": "mb",
+          "latitude": 38.7573,
+          "longitude": 137.8375,
+          "depth_km": 10,
+          "place": "91 km NW of Ryōtsu-minato, Japan",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyyw",
+          "source_file": "usgs.geojson",
+          "source_page": "",
+          "source_row": ""
+        }
+      ],
       "revised": [
         {
-          "id": "us7000ty9l",
+          "id": "us7000u5ua",
           "fields": {
             "time": {
-              "old": "2026-11-15T00:04:22.200000+08:00",
-              "new": "2026-11-15T00:04:22.273000+08:00"
+              "old": "2026-12-12T19:20:40.920000+08:00",
+              "new": "2026-12-12T19:20:38.879000+08:00"
+            },
+            "magnitude": {
+              "old": 5.4,
+              "new": 5.5
             },
             "latitude": {
-              "old": 8.3992,
-              "new": 8.3995
+              "old": 2.803,
+              "new": 2.7506
             },
             "longitude": {
-              "old": 126.2106,
-              "new": 126.19
+              "old": 126.5693,
+              "new": 126.6628
             },
             "depth_km": {
-              "old": 154.066,
-              "new": 155.12
+              "old": 51.345,
+              "new": 37.381
             },
             "place": {
-              "old": "7 km SE of Tagbina, Philippines",
-              "new": "6 km SSE of Tagbina, Philippines"
+              "old": "199 km NW of Tobelo, Indonesia",
+              "new": "187 km NW of Tobelo, Indonesia"
+            }
+          }
+        },
+        {
+          "id": "us7000u61t",
+          "fields": {
+            "time": {
+              "old": "2026-12-14T05:13:20.947000+08:00",
+              "new": "2026-12-14T05:13:20.863000+08:00"
+            },
+            "latitude": {
+              "old": 35.844,
+              "new": 35.8327
+            },
+            "longitude": {
+              "old": 105.37,
+              "new": 105.3882
+            },
+            "place": {
+              "old": "74 km ENE of Dingxi, China",
+              "new": "75 km ENE of Dingxi, China"
             }
           }
         }
@@ -53,10 +114,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-20T13:01:54+08:00"
+      "bulletin_checked_at": "2026-12-21T13:41:58+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-20T13:01:54+08:00",
+      "updated_at": "2026-12-21T13:41:58+08:00",
       "status": "ok",
       "warning": "",
       "count": 4020,
