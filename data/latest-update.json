@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-21T13:41:58+08:00",
+  "checked_at": "2026-12-22T14:45:09+08:00",
   "counts": {
     "cea": 362,
-    "usgs": 4020
+    "usgs": 4021
   },
   "errors": {
     "annual": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,94 +16,25 @@
     "usgs": {
       "added": [
         {
-          "id": "us7000u5u2",
+          "id": "us7000u7pn",
           "source": "USGS ComCat",
-          "time": "2026-12-12T17:27:47.263000+08:00",
-          "date": "2026-12-12 17:27:47",
+          "time": "2026-12-22T02:55:31.717000+08:00",
+          "date": "2026-12-22 02:55:31",
           "year": 2026,
-          "magnitude": 5,
-          "mag_type": "mww",
-          "latitude": 5.4958,
-          "longitude": 125.4495,
-          "depth_km": 204.392,
-          "place": "9 km SSE of Bukid, Philippines",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        }
-      ],
-      "removed": [
-        {
-          "id": "us7000tyyw",
-          "source": "USGS ComCat",
-          "time": "2026-11-18T17:37:00.673000+08:00",
-          "date": "2026-11-18 17:37:00",
-          "year": 2026,
-          "magnitude": 5.3,
+          "magnitude": 5.1,
           "mag_type": "mb",
-          "latitude": 38.7573,
-          "longitude": 137.8375,
-          "depth_km": 10,
-          "place": "91 km NW of Ryōtsu-minato, Japan",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyyw",
+          "latitude": 29.1149,
+          "longitude": 141.4622,
+          "depth_km": 54.115,
+          "place": "Izu Islands, Japan region",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
           "source_file": "usgs.geojson",
           "source_page": "",
           "source_row": ""
         }
       ],
-      "revised": [
-        {
-          "id": "us7000u5ua",
-          "fields": {
-            "time": {
-              "old": "2026-12-12T19:20:40.920000+08:00",
-              "new": "2026-12-12T19:20:38.879000+08:00"
-            },
-            "magnitude": {
-              "old": 5.4,
-              "new": 5.5
-            },
-            "latitude": {
-              "old": 2.803,
-              "new": 2.7506
-            },
-            "longitude": {
-              "old": 126.5693,
-              "new": 126.6628
-            },
-            "depth_km": {
-              "old": 51.345,
-              "new": 37.381
-            },
-            "place": {
-              "old": "199 km NW of Tobelo, Indonesia",
-              "new": "187 km NW of Tobelo, Indonesia"
-            }
-          }
-        },
-        {
-          "id": "us7000u61t",
-          "fields": {
-            "time": {
-              "old": "2026-12-14T05:13:20.947000+08:00",
-              "new": "2026-12-14T05:13:20.863000+08:00"
-            },
-            "latitude": {
-              "old": 35.844,
-              "new": 35.8327
-            },
-            "longitude": {
-              "old": 105.37,
-              "new": 105.3882
-            },
-            "place": {
-              "old": "74 km ENE of Dingxi, China",
-              "new": "75 km ENE of Dingxi, China"
-            }
-          }
-        }
-      ]
+      "removed": [],
+      "revised": []
     }
   },
   "sources": {
@@ -114,14 +45,14 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-21T13:41:58+08:00"
+      "bulletin_checked_at": "2026-12-22T14:45:09+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-21T13:41:58+08:00",
+      "updated_at": "2026-12-22T14:45:09+08:00",
       "status": "ok",
       "warning": "",
-      "count": 4020,
-      "latest_event": "2026-12-16T09:00:48.563000+08:00"
+      "count": 4021,
+      "latest_event": "2026-12-22T02:55:31.717000+08:00"
     }
   }
 }
