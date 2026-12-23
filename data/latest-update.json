@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T14:45:09+08:00",
+  "checked_at": "2026-12-23T14:01:37+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4021
@@ -14,25 +14,7 @@
       "revised": []
     },
     "usgs": {
-      "added": [
-        {
-          "id": "us7000u7pn",
-          "source": "USGS ComCat",
-          "time": "2026-12-22T02:55:31.717000+08:00",
-          "date": "2026-12-22 02:55:31",
-          "year": 2026,
-          "magnitude": 5.1,
-          "mag_type": "mb",
-          "latitude": 29.1149,
-          "longitude": 141.4622,
-          "depth_km": 54.115,
-          "place": "Izu Islands, Japan region",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        }
-      ],
+      "added": [],
       "removed": [],
       "revised": []
     }
@@ -45,10 +27,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-22T14:45:09+08:00"
+      "bulletin_checked_at": "2026-12-23T14:01:37+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-22T14:45:09+08:00",
+      "updated_at": "2026-12-23T14:01:37+08:00",
       "status": "ok",
       "warning": "",
       "count": 4021,

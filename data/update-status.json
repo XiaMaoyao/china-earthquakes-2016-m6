@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T14:45:09+08:00",
+  "checked_at": "2026-12-23T14:01:37+08:00",
   "schedule": "每天北京时间08:15（GitHub排队可能稍延迟）",
   "sources": {
     "cea": {
@@ -9,10 +9,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-22T14:45:09+08:00"
+      "bulletin_checked_at": "2026-12-23T14:01:37+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-22T14:45:09+08:00",
+      "updated_at": "2026-12-23T14:01:37+08:00",
       "status": "ok",
       "warning": "",
       "count": 4021,
