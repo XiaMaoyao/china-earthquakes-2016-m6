@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-23T14:01:37+08:00",
+  "checked_at": "2026-12-24T14:06:23+08:00",
   "counts": {
     "cea": 362,
-    "usgs": 4021
+    "usgs": 4022
   },
   "errors": {
     "annual": "HTTPError: HTTP Error 403: Forbidden"
@@ -14,7 +14,25 @@
       "revised": []
     },
     "usgs": {
-      "added": [],
+      "added": [
+        {
+          "id": "us7000u89g",
+          "source": "USGS ComCat",
+          "time": "2026-12-24T12:06:29.632000+08:00",
+          "date": "2026-12-24 12:06:29",
+          "year": 2026,
+          "magnitude": 5.1,
+          "mag_type": "mb",
+          "latitude": 34.6553,
+          "longitude": 141.0788,
+          "depth_km": 42.351,
+          "place": "88 km SE of Shinmachi, Japan",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
+          "source_file": "usgs.geojson",
+          "source_page": "",
+          "source_row": ""
+        }
+      ],
       "removed": [],
       "revised": []
     }
@@ -27,14 +45,14 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-23T14:01:37+08:00"
+      "bulletin_checked_at": "2026-12-24T14:06:23+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-23T14:01:37+08:00",
+      "updated_at": "2026-12-24T14:06:23+08:00",
       "status": "ok",
       "warning": "",
-      "count": 4021,
-      "latest_event": "2026-12-22T02:55:31.717000+08:00"
+      "count": 4022,
+      "latest_event": "2026-12-24T12:06:29.632000+08:00"
     }
   }
 }
