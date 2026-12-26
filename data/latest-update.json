@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-25T14:00:40+08:00",
+  "checked_at": "2026-12-26T13:54:03+08:00",
   "counts": {
     "cea": 362,
-    "usgs": 4024
+    "usgs": 4025
   },
   "errors": {
     "annual": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,35 +16,18 @@
     "usgs": {
       "added": [
         {
-          "id": "us7000u8bk",
+          "id": "us7000u8jv",
           "source": "USGS ComCat",
-          "time": "2026-12-24T22:37:12.397000+08:00",
-          "date": "2026-12-24 22:37:12",
+          "time": "2026-12-26T05:52:23.612000+08:00",
+          "date": "2026-12-26 05:52:23",
           "year": 2026,
-          "magnitude": 5.3,
-          "mag_type": "mww",
-          "latitude": 5.6923,
-          "longitude": 126.344,
-          "depth_km": 114.925,
-          "place": "76 km SSE of Pondaguitan, Philippines",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        },
-        {
-          "id": "us7000u8c3",
-          "source": "USGS ComCat",
-          "time": "2026-12-25T00:23:53.844000+08:00",
-          "date": "2026-12-25 00:23:53",
-          "year": 2026,
-          "magnitude": 5,
+          "magnitude": 5.5,
           "mag_type": "mb",
-          "latitude": 32.3667,
-          "longitude": 76.39,
-          "depth_km": 10,
-          "place": "17 km NNE of Dharamsala, India",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
+          "latitude": 0.8933,
+          "longitude": 119.93,
+          "depth_km": 35,
+          "place": "199 km N of Palu, Indonesia",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
           "source_file": "usgs.geojson",
           "source_page": "",
           "source_row": ""
@@ -62,14 +45,14 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-25T14:00:40+08:00"
+      "bulletin_checked_at": "2026-12-26T13:54:03+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-25T14:00:40+08:00",
+      "updated_at": "2026-12-26T13:54:03+08:00",
       "status": "ok",
       "warning": "",
-      "count": 4024,
-      "latest_event": "2026-12-25T00:23:53.844000+08:00"
+      "count": 4025,
+      "latest_event": "2026-12-26T05:52:23.612000+08:00"
     }
   }
 }
