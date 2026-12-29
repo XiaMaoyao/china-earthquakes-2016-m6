@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-28T14:36:18+08:00",
+  "checked_at": "2026-12-29T15:09:17+08:00",
   "counts": {
     "cea": 362,
-    "usgs": 4029
+    "usgs": 4030
   },
   "errors": {
     "annual": "HTTPError: HTTP Error 403: Forbidden"
@@ -16,35 +16,18 @@
     "usgs": {
       "added": [
         {
-          "id": "us7000u8wk",
+          "id": "us7000u91t",
           "source": "USGS ComCat",
-          "time": "2026-12-28T05:40:07.858000+08:00",
-          "date": "2026-12-28 05:40:07",
+          "time": "2026-12-29T02:45:33.494000+08:00",
+          "date": "2026-12-29 02:45:33",
           "year": 2026,
           "magnitude": 5.1,
           "mag_type": "mb",
-          "latitude": 12.5296,
-          "longitude": 143.6892,
-          "depth_km": 35,
-          "place": "133 km SW of Merizo Village, Guam",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        },
-        {
-          "id": "us7000u8wt",
-          "source": "USGS ComCat",
-          "time": "2026-12-28T06:11:38.834000+08:00",
-          "date": "2026-12-28 06:11:38",
-          "year": 2026,
-          "magnitude": 5,
-          "mag_type": "mb",
-          "latitude": 36.5095,
-          "longitude": 71.2612,
-          "depth_km": 223.919,
-          "place": "31 km SW of Ashkāsham, Afghanistan",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt",
+          "latitude": 0.5208,
+          "longitude": 126.9013,
+          "depth_km": 64.499,
+          "place": "61 km WSW of Ternate, Indonesia",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
           "source_file": "usgs.geojson",
           "source_page": "",
           "source_row": ""
@@ -62,14 +45,14 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-28T14:36:18+08:00"
+      "bulletin_checked_at": "2026-12-29T15:09:17+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-28T14:36:18+08:00",
+      "updated_at": "2026-12-29T15:09:17+08:00",
       "status": "ok",
       "warning": "",
-      "count": 4029,
-      "latest_event": "2026-12-28T06:11:38.834000+08:00"
+      "count": 4030,
+      "latest_event": "2026-12-29T02:45:33.494000+08:00"
     }
   }
 }
