@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T14:29:37+08:00",
+  "checked_at": "2026-12-31T14:23:39+08:00",
   "counts": {
     "cea": 362,
     "usgs": 4031
@@ -14,53 +14,27 @@
       "revised": []
     },
     "usgs": {
-      "added": [
-        {
-          "id": "us7000u9ah",
-          "source": "USGS ComCat",
-          "time": "2026-12-30T10:14:09.215000+08:00",
-          "date": "2026-12-30 10:14:09",
-          "year": 2026,
-          "magnitude": 5.1,
-          "mag_type": "mww",
-          "latitude": 40.7188,
-          "longitude": 140.8193,
-          "depth_km": 10.321,
-          "place": "13 km SSE of Aomori, Japan",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
-          "source_file": "usgs.geojson",
-          "source_page": "",
-          "source_row": ""
-        }
-      ],
+      "added": [],
       "removed": [],
       "revised": [
         {
-          "id": "us6000uf62",
+          "id": "us7000ttis",
           "fields": {
-            "time": {
-              "old": "2026-12-03T04:07:10.219000+08:00",
-              "new": "2026-12-03T04:07:10.611000+08:00"
-            },
             "magnitude": {
               "old": 5.4,
-              "new": 5.5
+              "new": 5.1
             },
             "mag_type": {
               "old": "mb",
               "new": "mww"
             },
             "latitude": {
-              "old": 2.9808,
-              "new": 2.915
+              "old": 32.4692,
+              "new": 32.469
             },
             "longitude": {
-              "old": 126.8108,
-              "new": 126.6353
-            },
-            "place": {
-              "old": "192 km NW of Tobelo, Indonesia",
-              "new": "201 km NW of Tobelo, Indonesia"
+              "old": 93.9084,
+              "new": 93.909
             }
           }
         }
@@ -75,10 +49,10 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-30T14:29:37+08:00"
+      "bulletin_checked_at": "2026-12-31T14:23:39+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-30T14:29:37+08:00",
+      "updated_at": "2026-12-31T14:23:39+08:00",
       "status": "ok",
       "warning": "",
       "count": 4031,
