@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-31T14:23:39+08:00",
+  "checked_at": "2027-01-01T14:56:16+08:00",
   "counts": {
     "cea": 362,
-    "usgs": 4031
+    "usgs": 4030
   },
   "errors": {
     "annual": "HTTPError: HTTP Error 403: Forbidden"
@@ -15,26 +15,98 @@
     },
     "usgs": {
       "added": [],
-      "removed": [],
+      "removed": [
+        {
+          "id": "us7000u5s0",
+          "source": "USGS ComCat",
+          "time": "2026-12-12T09:20:31.651000+08:00",
+          "date": "2026-12-12 09:20:31",
+          "year": 2026,
+          "magnitude": 5,
+          "mag_type": "mb",
+          "latitude": 2.7403,
+          "longitude": 126.7571,
+          "depth_km": 35,
+          "place": "178 km NW of Tobelo, Indonesia",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
+          "source_file": "usgs.geojson",
+          "source_page": "",
+          "source_row": ""
+        }
+      ],
       "revised": [
         {
-          "id": "us7000ttis",
+          "id": "us6000u43g",
           "fields": {
-            "magnitude": {
-              "old": 5.4,
-              "new": 5.1
-            },
-            "mag_type": {
-              "old": "mb",
-              "new": "mww"
+            "time": {
+              "old": "2026-10-22T22:33:40.279000+08:00",
+              "new": "2026-10-22T22:33:40.350000+08:00"
             },
             "latitude": {
-              "old": 32.4692,
-              "new": 32.469
+              "old": 32.3547,
+              "new": 32.366
             },
             "longitude": {
-              "old": 93.9084,
-              "new": 93.909
+              "old": 93.8178,
+              "new": 93.7792
+            },
+            "place": {
+              "old": "192 km ENE of Nagqu, China",
+              "new": "190 km ENE of Nagqu, China"
+            }
+          }
+        },
+        {
+          "id": "us6000uh77",
+          "fields": {
+            "time": {
+              "old": "2026-12-09T19:07:18.213000+08:00",
+              "new": "2026-12-09T19:07:18.587000+08:00"
+            },
+            "magnitude": {
+              "old": 5.3,
+              "new": 5
+            },
+            "latitude": {
+              "old": 3.8238,
+              "new": 3.8194
+            },
+            "longitude": {
+              "old": 122.9091,
+              "new": 122.9115
+            },
+            "depth_km": {
+              "old": 544.101,
+              "new": 550.668
+            },
+            "place": {
+              "old": "268 km SSE of Tabiauan, Philippines",
+              "new": "269 km SSE of Tabiauan, Philippines"
+            }
+          }
+        },
+        {
+          "id": "us7000u5ly",
+          "fields": {
+            "time": {
+              "old": "2026-12-11T23:53:29.259000+08:00",
+              "new": "2026-12-11T23:53:31.139000+08:00"
+            },
+            "latitude": {
+              "old": 37.2411,
+              "new": 37.3512
+            },
+            "longitude": {
+              "old": 142.1856,
+              "new": 142.1886
+            },
+            "depth_km": {
+              "old": 29.626,
+              "new": 41.74
+            },
+            "place": {
+              "old": "104 km E of Tomioka, Japan",
+              "new": "103 km E of Tomioka, Japan"
             }
           }
         }
@@ -49,13 +121,13 @@
       "count": 362,
       "latest_event": "2026-12-14T05:13:19+08:00",
       "annual_checked_at": "2026-12-14T11:18:51+08:00",
-      "bulletin_checked_at": "2026-12-31T14:23:39+08:00"
+      "bulletin_checked_at": "2027-01-01T14:56:16+08:00"
     },
     "usgs": {
-      "updated_at": "2026-12-31T14:23:39+08:00",
+      "updated_at": "2027-01-01T14:56:16+08:00",
       "status": "ok",
       "warning": "",
-      "count": 4031,
+      "count": 4030,
       "latest_event": "2026-12-30T10:14:09.215000+08:00"
     }
   }
